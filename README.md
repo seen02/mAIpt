@@ -2,6 +2,8 @@
 
 # 마이피티 mAIpt
 
+<img src="./assets/app-image/maipt-overview.png" width="100%" alt="마이피티 실시간 AI 자세 코칭, 운동 기록 분석, AI 운동 리포트 화면">
+
 
 > 💡 **Notice**  
 > 이 레포지토리는 실제 소스 코드를 비공개 처리한 앱의 기술 구조 설명 문서입니다.  
